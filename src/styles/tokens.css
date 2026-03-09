@@ -1,0 +1,140 @@
+/* ─── AGENTOPS DESIGN TOKENS ─────────────────────────────────────────────────
+   Single source of truth for all colors, typography, spacing, and radii.
+   Import this first in main.jsx before any other styles.
+──────────────────────────────────────────────────────────────────────────── */
+
+:root {
+
+  /* ── Brand ────────────────────────────────────────────────────────────────── */
+  --brand-primary:        #22d3ee;   /* cyan  — VERA active, live data         */
+  --brand-accent:         #a78bfa;   /* violet — CI/CD gate, deploy            */
+  --brand-danger:         #f87171;   /* red   — failure, block, loss           */
+  --brand-warn:           #fb923c;   /* orange — drift, inflection, caution    */
+  --brand-success:        #4ade80;   /* green — OK, passing, safe              */
+  --brand-gold:           #fbbf24;   /* amber — calibration gap, warning       */
+
+  /* ── Background scale (darkest → lightest) ──────────────────────────────── */
+  --bg-base:              #080b10;   /* page root — deepest black              */
+  --bg-app:               #0a0c10;   /* main app shell                         */
+  --bg-panel:             #0d1018;   /* panel backgrounds                      */
+  --bg-card:              #0f1520;   /* cards, sections                        */
+  --bg-card-alt:          #0d1219;   /* card headers, table headers            */
+  --bg-elevated:          #141c28;   /* hover states, drilldown items          */
+  --bg-inset:             #0a0f1a;   /* inset items inside cards               */
+
+  /* ── Semantic backgrounds ────────────────────────────────────────────────── */
+  --bg-success-subtle:    #0d1a12;
+  --bg-danger-subtle:     #1a0d0d;
+  --bg-warn-subtle:       #1a1208;
+  --bg-brand-subtle:      #0d1a2e;
+  --bg-violet-subtle:     #1a1040;
+
+  /* ── Border scale ────────────────────────────────────────────────────────── */
+  --border-base:          #1e2535;   /* default card/section borders           */
+  --border-elevated:      #2e3a4e;   /* hover/focus borders                    */
+  --border-success:       #166534;
+  --border-danger:        #7f1d1d;
+  --border-warn:          #92400e;
+  --border-brand:         #0e4f6e;
+  --border-violet:        #4c1d95;
+
+  /* ── Text scale ──────────────────────────────────────────────────────────── */
+  --text-primary:         #f8fafc;   /* headings, key numbers                  */
+  --text-secondary:       #e2e8f0;   /* body, table values                     */
+  --text-tertiary:        #94a3b8;   /* labels, descriptions                   */
+  --text-muted:           #64748b;   /* sub-labels, units                      */
+  --text-faint:           #475569;   /* tx IDs, timestamps                     */
+  --text-ghost:           #2e3a4e;   /* disabled, placeholder                  */
+  --text-invisible:       #1e2535;   /* nearly-hidden watermarks               */
+
+  /* ── Semantic text ───────────────────────────────────────────────────────── */
+  --text-success:         #4ade80;
+  --text-danger:          #f87171;
+  --text-warn:            #fb923c;
+  --text-brand:           #22d3ee;
+  --text-violet:          #a78bfa;
+  --text-gold:            #fbbf24;
+
+  /* ── Typography ──────────────────────────────────────────────────────────── */
+  --font-mono:            'JetBrains Mono', 'Fira Code', monospace;
+  --font-display:         'Syne', system-ui, sans-serif;
+
+  --text-2xs:             9px;
+  --text-xs:              10px;
+  --text-sm:              11px;
+  --text-base:            12px;
+  --text-md:              13px;
+  --text-lg:              15px;
+  --text-xl:              18px;
+  --text-2xl:             22px;
+  --text-3xl:             26px;
+  --text-4xl:             32px;
+
+  --font-regular:         400;
+  --font-medium:          500;
+  --font-semibold:        600;
+  --font-bold:            700;
+  --font-extrabold:       800;
+
+  --tracking-tight:       -0.5px;
+  --tracking-normal:      0;
+  --tracking-wide:        0.04em;
+  --tracking-wider:       0.08em;
+  --tracking-widest:      0.12em;
+
+  --leading-none:         1;
+  --leading-tight:        1.2;
+  --leading-normal:       1.5;
+  --leading-relaxed:      1.7;
+
+  /* ── Spacing ─────────────────────────────────────────────────────────────── */
+  --space-1:              4px;
+  --space-2:              6px;
+  --space-3:              8px;
+  --space-4:              10px;
+  --space-5:              12px;
+  --space-6:              14px;
+  --space-7:              16px;
+  --space-8:              20px;
+  --space-9:              24px;
+  --space-10:             28px;
+  --space-11:             32px;
+  --space-12:             40px;
+
+  /* ── Border radius ───────────────────────────────────────────────────────── */
+  --radius-sm:            4px;
+  --radius-md:            6px;
+  --radius-lg:            8px;
+  --radius-xl:            10px;
+  --radius-2xl:           12px;
+  --radius-full:          9999px;
+
+  /* ── Shadows / glows ─────────────────────────────────────────────────────── */
+  --glow-brand:           0 0 12px #22d3ee55;
+  --glow-danger:          0 0 12px #f8717155;
+  --glow-success:         0 0 8px  #4ade8055;
+  --glow-violet:          0 0 12px #a78bfa55;
+  --shadow-card:          0 4px 24px rgba(0,0,0,0.4);
+  --shadow-modal:         0 0 40px rgba(248,113,113,0.13);
+
+  /* ── Z-index scale ───────────────────────────────────────────────────────── */
+  --z-base:               0;
+  --z-raised:             10;
+  --z-dropdown:           50;
+  --z-overlay:            100;
+  --z-modal:              200;
+  --z-toast:              300;
+
+  /* ── Transitions ─────────────────────────────────────────────────────────── */
+  --ease-default:         0.2s ease;
+  --ease-slow:            0.4s ease;
+  --ease-spring:          0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Demo-specific ───────────────────────────────────────────────────────── */
+  --panel-left-bg:        var(--bg-app);
+  --panel-right-bg:       var(--bg-base);
+  --divider-color:        var(--border-base);
+  --divider-active-color: var(--brand-primary);
+  --header-height:        52px;
+  --label-bar-height:     32px;
+}
